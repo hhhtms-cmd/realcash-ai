@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>真金AI早报 | RealCash AI</title>
+  <meta name="description" content="面向非技术商业创始人的每日 AI 商业验证简报：只看支付平台实锤验证的创业机会、领军人物真观点与 All-In 拆解。" />
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-alt: #f0f4f8;
+      --text: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-text: #115e59;
+      --amber-bg: #fef3c7;
+      --amber-text: #92400e;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-badge {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: linear-gradient(135deg, #0f766e, #0d9488); color: #fff;
+      font-weight: 800; font-size: 19px; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 10px rgba(15, 118, 110, 0.25);
+    }
+    .brand h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+    .brand p { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+    .issue-picker { display: flex; align-items: center; gap: 10px; }
+    .issue-picker label { font-size: 13px; color: var(--text-secondary); font-weight: 600; }
+    .issue-picker select {
+      appearance: none; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 32px 8px 12px; font-size: 14px; font-weight: 600;
+      color: var(--text); cursor: pointer; box-shadow: var(--shadow);
+      background-image: linear-gradient(45deg, transparent 50%, #6b7280 50%), linear-gradient(135deg, #6b7280 50%, transparent 50%);
+      background-position: calc(100% - 16px) 52%, calc(100% - 11px) 52%;
+      background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+    }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 26px 28px; box-shadow: var(--shadow); margin-bottom: 20px;
+    }
+    .hero-meta {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700;
+      color: var(--accent-text); background: var(--accent-soft); padding: 4px 10px;
+      border-radius: 999px; margin-bottom: 12px;
+    }
+    .hero h2 { font-size: 26px; font-weight: 800; line-height: 1.3; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .hero p { color: var(--text-secondary); font-size: 15px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .kpi-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 18px 16px; box-shadow: var(--shadow);
+    }
+    .kpi-value { font-size: 22px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 4px; }
+    .kpi-label { font-size: 12.5px; color: var(--text-muted); line-height: 1.4; }
+    .rec-card {
+      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%); color: #f8fafc;
+      border-radius: var(--radius); padding: 24px 26px; margin-bottom: 26px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+    }
+    .rec-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #5eead4; margin-bottom: 8px; }
+    .rec-card h3 { font-size: 20px; font-weight: 800; line-height: 1.35; margin-bottom: 12px; }
+    .rec-card ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; color: #e2e8f0; }
+    .section { margin-bottom: 28px; }
+    .section-title { font-size: 18px; font-weight: 800; color: var(--text); margin-bottom: 14px; }
+    .opp-grid { display: flex; flex-direction: column; gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px 24px; box-shadow: var(--shadow);
+    }
+    .opp-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .opp-name { font-size: 19px; font-weight: 800; color: var(--text); }
+    .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+    .badge-green { background: var(--accent-soft); color: var(--accent-text); }
+    .badge-amber { background: var(--amber-bg); color: var(--amber-text); }
+    .metrics-row {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px;
+      background: var(--surface-alt); border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-size: 13.5px;
+    }
+    .metric-item strong { color: var(--text-secondary); font-weight: 600; }
+    .opp-body { display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; color: var(--text-secondary); }
+    .opp-body strong { color: var(--text); }
+    .card-footer {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 8px; font-size: 13px; color: var(--text-muted);
+    }
+    .leaders-grid, .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .leader-name { font-size: 16px; font-weight: 800; margin-bottom: 4px; }
+    .leader-topic { font-size: 14px; font-weight: 700; color: var(--accent-text); margin-bottom: 8px; }
+    .leader-text { font-size: 14px; color: var(--text-secondary); margin-bottom: 10px; }
+    .leader-insight {
+      background: var(--surface-alt); border-left: 3px solid var(--accent);
+      padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--text); margin-bottom: 10px;
+    }
+    .note-box {
+      background: var(--surface); border: 1px dashed #cbd5e1; border-radius: 12px;
+      padding: 14px 16px; font-size: 14px; color: var(--text-secondary); margin-top: 12px;
+    }
+    .mini-label { font-size: 12px; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; }
+    .allin-title { font-size: 16px; font-weight: 800; margin-bottom: 8px; line-height: 1.4; }
+    .allin-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; font-size: 13.5px; font-weight: 600; }
+    .sources-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+    .sources-list li { padding-left: 16px; position: relative; }
+    .sources-list li::before { content: "•"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+    .footer { text-align: center; font-size: 12.5px; color: var(--text-muted); margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .loading { text-align: center; padding: 48px 20px; color: var(--text-muted); font-size: 15px; }
+    @media (max-width: 720px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .leaders-grid, .two-col, .metrics-row { grid-template-columns: 1fr; }
+      .hero { padding: 20px; }
+      .hero h2 { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">¥</div>
+        <div>
+          <h1>真金AI早报 · RealCash AI</h1>
+          <p>严格核实 · 面向非技术商业创始人的每日 AI 变现简报</p>
+        </div>
+      </div>
+      <div class="issue-picker">
+        <label for="issueSelect">切换期次</label>
+        <select id="issueSelect" aria-label="选择早报日期"></select>
+      </div>
+    </header>
+    <main id="app"><div class="loading">正在加载最新早报数据…</div></main>
+    <footer class="footer">
+      <p>真金AI早报（RealCash AI）· 所有营收数字均来自支付平台公开验证页与一手来源，每日自动核查更新。</p>
+    </footer>
+  </div>
+  <script>
+    const app = document.getElementById("app");
+    const select = document.getElementById("issueSelect");
+    function esc(s) {
+      if (s === null || s === undefined) return "";
+      return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;");
+    }
+    function render(issue) {
+      const kpis = (issue.kpis || []).map(k => `<div class="kpi-card"><div class="kpi-value">${esc(k.value)}</div><div class="kpi-label">${esc(k.label)}</div></div>`).join("");
+      const reasons = ((issue.recommendation && issue.recommendation.reasons) || []).map(r => `<li>${esc(r)}</li>`).join("");
+      const opps = (issue.opportunities || []).map(o => {
+        const tone = o.badgeTone === "amber" ? "badge-amber" : "badge-green";
+        return `<article class="card"><div class="opp-header"><div class="opp-name">${esc(o.name)}</div><span class="badge ${tone}">${esc(o.badge || "已验证")}</span></div><div class="metrics-row"><div class="metric-item"><strong>营收：</strong>${esc(o.revenue)}</div><div class="metric-item"><strong>MRR：</strong>${esc(o.mrr)}</div><div class="metric-item"><strong>订阅/用户：</strong>${esc(o.subs)}</div><div class="metric-item"><strong>定价：</strong>${esc(o.pricing)}</div><div class="metric-item"><strong>团队：</strong>${esc(o.team)}</div><div class="metric-item"><strong>验证状态：</strong>${esc(o.verifiedBy)}</div></div><div class="opp-body"><p><strong>卖什么给谁：</strong>${esc(o.whatItSells)}</p><p><strong>为什么掏钱：</strong>${esc(o.whyPay)}</p><p><strong>真伪需求判断：</strong>${esc(o.demandVerdict)}</p></div><div class="card-footer"><span>数据更新：${esc(o.updatedAt || issue.date)}</span>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.sourceLabel || "查看原始验证页")} →</a>` : ""}</div></article>`;
+      }).join("");
+      const leaders = (issue.leaders || []).length ? `<div class="leaders-grid">${issue.leaders.map(l => `<article class="card"><div class="leader-name">${esc(l.name)}</div><div class="leader-topic">${esc(l.topic)}</div><p class="leader-text">${esc(l.whatSaid)}</p><div class="leader-insight"><strong>创业启发：</strong>${esc(l.insight)}</div><div class="card-footer"><span>${esc(l.date || issue.date)}</span>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.sourceLabel || "查看来源")} →</a>` : ""}</div></article>`).join("")}</div>` : "";
+      const lNote = issue.leadersNote ? `<div class="note-box">${esc(issue.leadersNote)}</div>` : "";
+      const ep = (issue.allIn && issue.allIn.latestEpisode) || {};
+      const deb = (issue.allIn && issue.allIn.latestDebate) || {};
+      const sources = (issue.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join("");
+      app.innerHTML = `<section class="hero"><div class="hero-meta">期次 · ${esc(issue.date)}</div><h2>${esc(issue.issueTitle)}</h2><p>${esc(issue.summary)}</p></section><section class="kpi-grid">${kpis}</section>${issue.recommendation ? `<section class="rec-card"><div class="rec-eyebrow">今日唯一推荐方向</div><h3>${esc(issue.recommendation.headline)}</h3><ul>${reasons}</ul></section>` : ""}<section class="section"><h3 class="section-title">支付验证 AI 创业机会 Top 3</h3><div class="opp-grid">${opps}</div></section><section class="section"><h3 class="section-title">AI 领军人物新观点</h3>${leaders}${lNote}</section><section class="section"><h3 class="section-title">All-In Podcast 动态</h3><div class="two-col"><article class="card"><div class="mini-label">${esc(ep.label || "最新正片")}</div><div class="allin-title">${esc(ep.title || "暂无更新")}</div><p class="leader-text">${esc(ep.summary || "")}</p><div class="allin-links">${ep.url ? `<a href="${esc(ep.url)}" target="_blank" rel="noopener noreferrer">${esc(ep.sourceLabel || "观看正片")} →</a>` : ""}</div></article><article class="card"><div class="mini-label">${esc(deb.label || "核心分歧")}</div><div class="allin-title">${esc(deb.title || "")}</div><p class="leader-text">${esc(deb.summary || "")}</p>${deb.biasNote ? `<p class="leader-text" style="color:var(--text-muted);font-size:13px;">${esc(deb.biasNote)}</p>` : ""}<div class="allin-links">${deb.url ? `<a href="${esc(deb.url)}" target="_blank" rel="noopener noreferrer">${esc(deb.sourceLabel || "相关详摘")} →</a>` : ""}${deb.transcriptUrl ? `<a href="${esc(deb.transcriptUrl)}" target="_blank" rel="noopener noreferrer">${esc(deb.transcriptLabel || "文字稿")} →</a>` : ""}</div></article></div></section><section class="section"><h3 class="section-title">核实来源清单</h3><div class="card"><ul class="sources-list">${sources}</ul></div></section>`;
+    }
+    async function loadIssue(date) {
+      app.innerHTML = `<div class="loading">正在加载 ${esc(date)} 早报…</div>`;
+      try {
+        const res = await fetch(`data/issues/${date}.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        render(await res.json());
+      } catch (err) {
+        app.innerHTML = `<div class="card"><p style="color:#b91c1c;">加载 ${esc(date)} 数据失败：${esc(err.message)}</p></div>`;
+      }
+    }
+    async function init() {
+      try {
+        const res = await fetch(`data/index.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const index = await res.json();
+        const issues = index.issues || [];
+        if (!issues.length) { app.innerHTML = `<div class="card"><p>暂无已发布的早报期次。</p></div>`; return; }
+        select.innerHTML = issues.map(item => `<option value="${esc(item.date)}">${esc(item.date)} · ${esc(item.title || "")}</option>`).join("");
+        select.addEventListener("change", (e) => loadIssue(e.target.value));
+        loadIssue(issues[0].date);
+      } catch (err) {
+        app.innerHTML = `<div class="card"><p style="color:#b91c1c;">加载早报索引失败：${esc(err.message)}</p></div>`;
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
