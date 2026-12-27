@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-26",
+  "issueTitle": "42个客户稳赚1.7万美元月费，本地建站+AI SEO成为最稳收钱闭环",
+  "summary": "2026年12月26日核实简报：新增 3 个 Stripe 验证的 AI 获客/SEO 项目（overrank SEO、Backlinker AI、webdesign.so）；12 位 AI 领军人物今日无实锤新观点；All-In Podcast 今日无新正片。",
+  "kpis": [
+    {
+      "value": "$15,927",
+      "label": "overrank SEO 近30天营收（+30%）"
+    },
+    {
+      "value": "42 客户",
+      "label": "Backlinker AI 支撑 $17,250 MRR"
+    },
+    {
+      "value": "$24,588",
+      "label": "webdesign.so 首月+累计营收"
+    },
+    {
+      "value": "$600/月",
+      "label": "本地谷歌地图排名附加服务起步价"
+    }
+  ],
+  "recommendation": {
+    "headline": "今天就选一个方向：做“本地小老板 AI 获客包交付”（建站 + 每日 SEO + 外链保底）",
+    "reasons": [
+      "不需要上万用户才能赚钱：Backlinker AI 靠“保底 3 条高权重外链否则退款”，只服务 42 个月付 $300 的客户就做到 $17,250 MRR、累计 $58.2 万。",
+      "本地商家最容易看懂“建个好网站、谷歌地图排前面、每天自动发文章带来新客户”——overrank SEO 的谷歌地图排名附加包起步价就能收 $600/月，webdesign.so 上线仅 1 个多月就卖出 $24,588。",
+      "成本结构极友好：可以参考 webdesign.so 让客户/合作方承担 API 成本（自带 Key），或者打包成月费保底服务，是非技术创始人最稳、离真金最近的路线。"
+    ]
+  },
+  "opportunities": [
+    {
+      "name": "overrank SEO",
+      "badge": "真需求 · 8个月破10万",
+      "badgeTone": "green",
+      "revenue": "$15,927（近30天，+30%） / $101,005（累计）",
+      "mrr": "$14,319",
+      "subs": "314 个活跃订阅（约 1,156 用户）",
+      "pricing": "Growth $50/月（年付折 $25/月即 $300/年）；本地谷歌地图排名计划 $600/月起",
+      "team": "Joseph J. Kim（美国，2026 年 4 月成立，主要靠 FB/IG 广告获客）",
+      "verifiedBy": "TrustMRR（Stripe API Key 验证）",
+      "updatedAt": "2026-12-25 10:35 AM",
+      "whatItSells": "卖给企业、电商品牌和营销代理商的 AI 全自动 SEO 内容发布工具，每天自动往 Shopify、WordPress、Webflow、Wix、Squarespace 等网站发文章，另配谷歌地图排名与外链附加服务。",
+      "whyPay": "自己持续写 SEO 文章太慢太贵；系统全自动日更且提供 90 天效果保障，本地老板还能加购 $600/月 的谷歌地图排名直接拉客。",
+      "demandVerdict": "真需求。上线仅 8 个月做到累计 $101K，验证了“低价订阅走量 + 高价本地排名增购”的双层收入模型；目前挂牌 $230,000（1.2 倍营收）。",
+      "url": "https://trustmrr.com/startup/overrank-seo",
+      "sourceLabel": "TrustMRR 验证页"
+    },
+    {
+      "name": "Backlinker AI",
+      "badge": "真需求 · 高客单少客户",
+      "badgeTone": "green",
+      "revenue": "$15,459（近30天，+15%） / $582,651（累计）",
+      "mrr": "$17,250",
+      "subs": "42 个活跃订阅（约 200 历史/B2B 用户）",
+      "pricing": "Pro 套餐 $300/月（承诺至少 3 条 DR 30+ 外链，否则退款）",
+      "team": "Bennett（美国，2023 年 7 月成立）",
+      "verifiedBy": "TrustMRR（Stripe API Key 验证，近 10 天）",
+      "updatedAt": "2026-12-16 09:58 AM",
+      "whatItSells": "卖给营销机构、创始人和 SEO 团队的 AI 记者/编辑外联自动化服务（对接 Featured.com、HelpAB2BWriter、SOS 等平台）以获取高权重外链。",
+      "whyPay": "人工盯媒体提问并逐一写回复极耗时间；Backlinker AI 不仅全自动代发，还敢承诺“保底 3 条 DR 30+ 外链否则退款”，大大降低 B2B 客户下单门槛。",
+      "demandVerdict": "真需求。只靠 42 个付费客户就能维持 $17K+ 月收入、累计收超 $58 万，是最经典的“结果保底 + 高客单少客户”范本；目前挂牌 $350,000（1.9 倍营收）。",
+      "url": "https://trustmrr.com/startup/backlinker-ai",
+      "sourceLabel": "TrustMRR 验证页"
+    },
+    {
+      "name": "webdesign.so",
+      "badge": "真需求 · 首月起量",
+      "badgeTone": "green",
+      "revenue": "$9,539（近30天，+42%） / $24,588（累计）",
+      "mrr": "$99（主走 $219 一次性终身早鸟单）",
+      "subs": "1 个活跃月订阅（主要成交为限时终身包）",
+      "pricing": "限时 $219 一次性终身买断，后续转 $29/月；用户自带 API Key（自付底层成本）",
+      "team": "Jacky Chou（加拿大，2026 年 11 月成立）",
+      "verifiedBy": "TrustMRR（Stripe API Key 验证）",
+      "updatedAt": "2026-12-25 12:26 AM",
+      "whatItSells": "卖给建站代理商、自由职业者和本地获客从业者的一条龙工具：自动扫谷歌地图找“没有好网站的本地店”、AI 生成成品网站、管理外联话术与销售跟单并一键发布到 Cloudflare。",
+      "whyPay": "以前接本地建站单要先花大量时间找客户、做样稿提案；现在工具一键找店+出成品，成交效率成倍提升。",
+      "demandVerdict": "真需求。上线仅 1 个多月就卖出 $24.5K，且 BYOK（自带 API Key）设计让创始人零 token 亏损风险。",
+      "url": "https://trustmrr.com/startup/webdesign-so",
+      "sourceLabel": "TrustMRR 验证页"
+    }
+  ],
+  "leaders": [],
+  "leadersNote": "今天没值得看的：核查 Sam Altman、Dario Amodei、Demis Hassabis、Elon Musk、Jensen Huang、Andrej Karpathy、Yann LeCun、傅盛、李开复、周鸿祎、杨植麟、梁文锋在 2026-12-26 当天均无新的独立公开 AI 观点（当日新闻多为电影评述、国会听证会回顾及前亚马逊高管谈“AI slop”），严格不凑数。",
+  "allIn": {
+    "latestEpisode": {
+      "label": "今日无新更新 · 最新为 2026-12-24 专访",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "summary": "2026年12月26日暂无新正片发布。最新一期仍为 2026-12-24 已完整拆解的 Hugging Face CEO 专访（时长 53 分 47 秒）。",
+      "url": "https://www.youtube.com/@allin/videos",
+      "sourceLabel": "All-In 官方 YouTube 频道"
+    },
+    "latestDebate": {
+      "label": "延续跟踪",
+      "title": "详情见 2026-12-24 期刊",
+      "summary": "因今日无新期次，完整开源 vs. 闭源分歧与利益拆解请查阅站内 2026-12-24 往期。",
+      "biasNote": "不重复填充旧期内容，保持每日早报增量干净。",
+      "url": "https://finance.biggo.com/news/2561822721b8414b",
+      "sourceLabel": "BigGo 财经详摘",
+      "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+      "transcriptLabel": "完整文字稿"
+    }
+  },
+  "sources": [
+    {
+      "title": "TrustMRR — overrank SEO（Stripe 验证）",
+      "url": "https://trustmrr.com/startup/overrank-seo"
+    },
+    {
+      "title": "TrustMRR — Backlinker AI（Stripe 验证）",
+      "url": "https://trustmrr.com/startup/backlinker-ai"
+    },
+    {
+      "title": "TrustMRR — webdesign.so（Stripe 验证）",
+      "url": "https://trustmrr.com/startup/webdesign-so"
+    },
+    {
+      "title": "All-In Podcast 官方 YouTube 频道",
+      "url": "https://www.youtube.com/@allin/videos"
+    },
+    {
+      "title": "All-In Podcast — Hugging Face CEO 专访文字稿",
+      "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source"
+    }
+  ]
+}
