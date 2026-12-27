@@ -122,6 +122,152 @@
     {
       "title": "All-In Podcast — Hugging Face CEO 专访文字稿",
       "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source"
+    },
+    {
+      "title": "Al Jazeera — 美中同意将贸易休战延长 6 个月",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+      "title": "Anadolu Agency — 12 月 26 日国际局势早报",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471"
+    },
+    {
+      "title": "Modern Diplomacy — 巴格达美使馆周边高度戒备",
+      "url": "https://moderndiplomacy.eu/2026/12/26/baghdad-on-high-alert-after-iraqi-militia-warning-near-us-embassy/"
+    },
+    {
+      "title": "The Guardian — 国际新闻与得州社会/宗教动态",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia"
     }
-  ]
+  ],
+  "worldNews": {
+    "overview": "截至 2026 年 12 月 26 日，全球局势呈现“贸易暂缓但科技加码、局部停火脆弱、美洲与中东地缘升温、气候与社会情绪承压”四条主线。",
+    "items": [
+      {
+        "title": "美中延长贸易休战 6 个月，但美国拟签署更严先进芯片出口管制",
+        "date": "2026-12-23 至 12-25",
+        "tags": [
+          "贸易",
+          "金融",
+          "科技",
+          "外交"
+        ],
+        "facts": "据半岛电视台与《卫报》报道，华盛顿与北京同意将贸易休战期延长 6 个月至 2027 年 7 月 10 日（维持釜山协议下相对较低关税并暂缓部分出口限制）。与此同时，据 WTOP 报道，特朗普于 12 月 24 日表示将签署进一步限制中国获取先进算力芯片的法案，同时强调保留对许可销售的裁量权；中国外交部发言人此前表示将采取坚决措施维护自身利益。",
+        "aiAnalysis": "这是典型的“总盘子稳住、核心赛道收紧”的双轨外交与经贸策略。延长休战有助于短期缓解美国国内通胀压力与零售供应链波动，为两国在财政与货币政策调整中留出缓冲期；但芯片法案将博弈焦点更深地锁定在 AI 算力底座与半导体供应链上。",
+        "butterflyEffect": "算力管制预期升温 → 跨国企业加速“非敏感产能多元布局”与 AI 芯片库存前置 → 开源模型与低能耗/中端算力方案需求上升 → 电力、散热与本土替代设备资本开支增加。",
+        "impacts": {
+          "countries": [
+            "美国",
+            "中国",
+            "日本",
+            "荷兰",
+            "韩国",
+            "东南亚转口国"
+          ],
+          "industries": [
+            "半导体与AI芯片",
+            "云计算/数据中心",
+            "跨境电商与零售",
+            "大宗消费品贸易",
+            "电力基础设施"
+          ]
+        },
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+        "sourceLabel": "Al Jazeera 报道"
+      },
+      {
+        "title": "俄乌两天圣诞停火到期后恢复打击，芬兰就领空侵犯召见俄大使",
+        "date": "2026-12-25 至 12-26",
+        "tags": [
+          "地缘政治",
+          "军事",
+          "外交",
+          "能源"
+        ],
+        "facts": "据阿纳多卢通讯社与《卫报》报道，俄乌为期两天的圣诞停火于周五到期（此前宣布还将围绕新年和东正教圣诞节安排另外两轮停火）；双方互指对方违约，基辅市长称停火结束后首都再遭导弹袭击。另据报道，芬兰外交部就 12 月 23 日领空侵犯召见俄罗斯大使——芬兰空军在中部击落一枚极可能是携爆俄巡航导弹的不明飞行物，芬兰总统斯图布表示目前无迹象显示芬兰是蓄意袭击目标。",
+        "aiAnalysis": "短期节日停火显示各方存在战术性降温窗口，但缺少独立核查机制导致互信极低。芬兰事件则凸显冲突外溢至北约成员国空域的误判风险，即便官方定性为“非蓄意”，仍会推动北欧与欧洲整体防空预算及能源安全考量维持高位。",
+        "butterflyEffect": "停火脆弱与领空警报 → 欧洲防务与反无人机/雷达采购预期持续走强 → 国际航运/航空绕飞保费维持偏高 → 欧洲财政在军费与民生补贴间承压，资金继续偏好防御性资产。",
+        "impacts": {
+          "countries": [
+            "俄罗斯",
+            "乌克兰",
+            "芬兰",
+            "欧盟及北约成员国",
+            "美国"
+          ],
+          "industries": [
+            "国防与防空系统",
+            "能源与天然气",
+            "民航与物流保险",
+            "网络安全",
+            "欧洲主权债市"
+          ]
+        },
+        "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471",
+        "sourceLabel": "Anadolu Agency 早报"
+      },
+      {
+        "title": "美南佛罗里达部分航班临时改航、美舰现身古巴外海；巴格达美使馆周边拉响警报",
+        "date": "2026-12-25 至 12-26",
+        "tags": [
+          "外交",
+          "安全",
+          "航运",
+          "金融"
+        ],
+        "facts": "据阿纳多卢通讯社报道，美国联邦航空局（FAA）以未说明的“特殊行动”为由，将部分飞往南佛罗里达的航班改航至周六晚，而媒体报道周四晚在古巴北岸附近发现一艘载有军用直升机的美国海军舰艇；特朗普对 NBC 表示尚未决定是否对古巴采取行动。另据 Modern Diplomacy 报道，伊拉克武装组织真主党旅（Kataib Hezbollah）警告巴格达美国使馆附近居民撤离，当地进入高度戒备状态。",
+        "aiAnalysis": "西半球（加勒比海）与中东同时出现军事与外交摩擦信号，虽目前尚属局地施压与威慑阶段，但对全球航运节点、旅游航线和油气情绪仍形成叠加扰动。市场通常会在节假日流动性偏低时对突发地缘消息更加敏感。",
+        "butterflyEffect": "空域/海域临时管制 → 加勒比与中东航线延误或改道成本上升 → 避险情绪短期推升黄金与油价波动 → 旅游、邮轮及外贸结算保险费率出现局部上调。",
+        "impacts": {
+          "countries": [
+            "美国",
+            "古巴",
+            "伊拉克",
+            "中东产油国",
+            "加勒比海周边国家"
+          ],
+          "industries": [
+            "航空与旅游邮轮",
+            "原油与能源化工",
+            "海运保险",
+            "贵金属避险资产"
+          ]
+        },
+        "url": "https://moderndiplomacy.eu/2026/12/26/baghdad-on-high-alert-after-iraqi-militia-warning-near-us-embassy/",
+        "sourceLabel": "Modern Diplomacy 报道"
+      },
+      {
+        "title": "文化、宗教与气候交织：西方 AI 信任度走低、社会张力与极端天气并发",
+        "date": "2026-12-25 至 12-26",
+        "tags": [
+          "文化",
+          "宗教",
+          "社会",
+          "气候与财政"
+        ],
+        "facts": "据《卫报》报道，一项调查显示西方公众对 AI 的态度正以“不信任”为主导；美国得克萨斯州穆斯林社区在清真寺袭击与仇恨威胁后保持高度警惕。与此同时，据 Modern Diplomacy 报道，墨西哥城瓜达卢佩圣母朝圣预计迎来约 1,300 万朝圣者。气候方面，厄瓜多尔与秘鲁因“哥斯拉”级厄尔尼诺遭遇严重滑坡，刚果（金）首都金沙萨洪灾已致至少 115 人遇难、5,600 余户受灾。",
+        "aiAnalysis": "宏观变量不止是利率和关税。社会与宗教张力会影响监管议程、社交平台内容审核成本与选举财政走向；公众对 AI 信任度下滑则可能放缓 C 端与企业端 AI 推广节奏；而强厄尔尼诺灾害直接冲击发展中国家基建财政与农产品/金属供应链。",
+        "butterflyEffect": "公众不信任叠加安全争议 → 欧美对 AI 及社交平台监管呼声增强 → 合规与风控类服务需求上升；强厄尔尼诺导致拉美/非洲矿产与农产品减产 → 铜、咖啡等大宗商品价格及灾后基建融资承压。",
+        "impacts": {
+          "countries": [
+            "美国",
+            "欧洲多国",
+            "墨西哥",
+            "秘鲁",
+            "厄瓜多尔",
+            "刚果（金）"
+          ],
+          "industries": [
+            "AI合规与安全审核",
+            "社交媒体",
+            "宗教文旅与消费",
+            "矿业与大宗农产品",
+            "工程基建与再保险"
+          ]
+        },
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+        "sourceLabel": "The Guardian 报道"
+      }
+    ]
+  }
 }
