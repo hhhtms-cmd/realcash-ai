@@ -3,186 +3,209 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>真金AI早报 | RealCash AI</title>
-  <meta name="description" content="面向非技术商业创始人的每日 AI 商业验证简报：只看支付平台实锤验证的创业机会、领军人物真观点与 All-In 拆解。" />
+  <title>真金AI早报 · RealCash AI</title>
   <style>
     :root {
-      --bg: #f6f7f9;
-      --surface: #ffffff;
-      --surface-alt: #f0f4f8;
-      --text: #111827;
-      --text-secondary: #4b5563;
-      --text-muted: #6b7280;
-      --border: #e5e7eb;
-      --accent: #0f766e;
-      --accent-soft: #ccfbf1;
-      --accent-text: #115e59;
-      --amber-bg: #fef3c7;
-      --amber-text: #92400e;
-      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-      --radius: 14px;
+      --bg: #f8f6f2; --surface: #ffffff; --surface-warm: #f3efe8;
+      --ink: #18181b; --ink-2: #3f3f46; --muted: #71717a; --line: #e4e0d8;
+      --emerald: #059669; --emerald-soft: #ecfdf5; --emerald-dark: #065f46;
+      --amber: #d97706; --amber-soft: #fffbeb; --amber-dark: #92400e;
+      --coral: #e11d48; --coral-soft: #fff1f2; --gold-hl: #fef08a; --dark-card: #18181b;
+      --radius: 18px; --shadow: 0 2px 10px rgba(24, 24, 27, 0.05); --shadow-hover: 0 12px 28px rgba(24, 24, 27, 0.09);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: var(--emerald-dark); text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
-    .container { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
-    .topbar {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    .nav {
+      position: sticky; top: 0; z-index: 50; background: rgba(248, 246, 242, 0.88);
+      backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand-badge {
-      width: 42px; height: 42px; border-radius: 12px;
-      background: linear-gradient(135deg, #0f766e, #0d9488); color: #fff;
-      font-weight: 800; font-size: 19px; display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 10px rgba(15, 118, 110, 0.25);
+    .nav-inner {
+      max-width: 960px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
-    .brand h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
-    .brand p { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
-    .issue-picker { display: flex; align-items: center; gap: 10px; }
-    .issue-picker label { font-size: 13px; color: var(--text-secondary); font-weight: 600; }
-    .issue-picker select {
-      appearance: none; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 10px; padding: 8px 32px 8px 12px; font-size: 14px; font-weight: 600;
-      color: var(--text); cursor: pointer; box-shadow: var(--shadow);
-      background-image: linear-gradient(45deg, transparent 50%, #6b7280 50%), linear-gradient(135deg, #6b7280 50%, transparent 50%);
-      background-position: calc(100% - 16px) 52%, calc(100% - 11px) 52%;
-      background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .logo {
+      width: 34px; height: 34px; border-radius: 10px; background: var(--ink); color: #fde047;
+      font-size: 18px; font-weight: 900; display: flex; align-items: center; justify-content: center;
     }
-    .hero {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 26px 28px; box-shadow: var(--shadow); margin-bottom: 20px;
+    .brand-title { font-size: 16px; font-weight: 900; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 11px; color: var(--muted); font-weight: 600; }
+    .date-select {
+      appearance: none; background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+      padding: 6px 28px 6px 14px; font-size: 13px; font-weight: 700; color: var(--ink); cursor: pointer;
+      box-shadow: var(--shadow);
+      background-image: linear-gradient(45deg, transparent 50%, #71717a 50%), linear-gradient(135deg, #71717a 50%, transparent 50%);
+      background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%;
+      background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; max-width: 260px;
     }
-    .hero-meta {
-      display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700;
-      color: var(--accent-text); background: var(--accent-soft); padding: 4px 10px;
-      border-radius: 999px; margin-bottom: 12px;
+    .container { max-width: 960px; margin: 0 auto; padding: 28px 20px 80px; }
+    .hero { margin-bottom: 24px; }
+    .hero-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .issue-pill { background: var(--ink); color: #fff; font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: 999px; }
+    .read-pill { background: var(--gold-hl); color: var(--ink); font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: 999px; }
+    .hero h1 { font-size: clamp(26px, 4.2vw, 38px); font-weight: 900; line-height: 1.22; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .hero-lead { font-size: 16px; color: var(--ink-2); max-width: 780px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 24px; }
+    .tab-btn {
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+      font-size: 13.5px; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease;
     }
-    .hero h2 { font-size: 26px; font-weight: 800; line-height: 1.3; letter-spacing: -0.02em; margin-bottom: 10px; }
-    .hero p { color: var(--text-secondary); font-size: 15px; }
-    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
-    .kpi-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 18px 16px; box-shadow: var(--shadow);
+    .tab-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .tab-btn.active { background: var(--ink); border-color: var(--ink); color: #fff; box-shadow: 0 4px 12px rgba(24,24,27,0.16); }
+    .kpi-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px; }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      padding: 16px 16px 14px; box-shadow: var(--shadow); position: relative; overflow: hidden;
     }
-    .kpi-value { font-size: 22px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 4px; }
-    .kpi-label { font-size: 12.5px; color: var(--text-muted); line-height: 1.4; }
-    .rec-card {
-      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%); color: #f8fafc;
-      border-radius: var(--radius); padding: 24px 26px; margin-bottom: 26px;
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+    .kpi::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--emerald); }
+    .kpi:nth-child(2)::before { background: var(--amber); }
+    .kpi:nth-child(3)::before { background: #2563eb; }
+    .kpi:nth-child(4)::before { background: var(--coral); }
+    .kpi-num { font-size: 24px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 4px; }
+    .kpi-lbl { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+    .playbook {
+      background: var(--dark-card); color: #fafafa; border-radius: var(--radius);
+      padding: 26px 28px; margin-bottom: 32px; box-shadow: 0 14px 32px rgba(24, 24, 27, 0.18); position: relative; overflow: hidden;
     }
-    .rec-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #5eead4; margin-bottom: 8px; }
-    .rec-card h3 { font-size: 20px; font-weight: 800; line-height: 1.35; margin-bottom: 12px; }
-    .rec-card ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; color: #e2e8f0; }
-    .section { margin-bottom: 28px; }
-    .section-title { font-size: 18px; font-weight: 800; color: var(--text); margin-bottom: 14px; }
-    .opp-grid { display: flex; flex-direction: column; gap: 16px; }
-    .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 22px 24px; box-shadow: var(--shadow);
+    .playbook::after { content: "⚡"; position: absolute; right: 22px; top: 14px; font-size: 64px; opacity: 0.08; pointer-events: none; }
+    .pb-tag { display: inline-block; background: #fde047; color: #18181b; font-size: 12px; font-weight: 900; padding: 3px 10px; border-radius: 6px; margin-bottom: 12px; }
+    .playbook h2 { font-size: clamp(20px, 2.8vw, 25px); font-weight: 900; line-height: 1.35; margin-bottom: 18px; color: #fff; }
+    .pb-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .pb-step { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.11); border-radius: 12px; padding: 14px; font-size: 13.5px; color: #e4e4e7; line-height: 1.55; }
+    .pb-step-num { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 999px; background: #fde047; color: #18181b; font-size: 12px; font-weight: 900; margin-bottom: 8px; }
+    .sec { margin-bottom: 34px; }
+    .sec.hidden { display: none; }
+    .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+    .sec-title { font-size: 20px; font-weight: 900; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+    .sec-sub { font-size: 13px; color: var(--muted); font-weight: 600; }
+    .opp-list { display: flex; flex-direction: column; gap: 18px; }
+    .opp-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px; box-shadow: var(--shadow); transition: transform 0.18s ease, box-shadow 0.18s ease;
     }
-    .opp-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-    .opp-name { font-size: 19px; font-weight: 800; color: var(--text); }
-    .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
-    .badge-green { background: var(--accent-soft); color: var(--accent-text); }
-    .badge-amber { background: var(--amber-bg); color: var(--amber-text); }
-    .metrics-row {
-      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px;
-      background: var(--surface-alt); border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-size: 13.5px;
+    .opp-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .opp-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .opp-rank-wrap { display: flex; align-items: center; gap: 12px; }
+    .opp-rank { width: 36px; height: 36px; border-radius: 10px; background: var(--surface-warm); color: var(--ink); font-weight: 900; font-size: 15px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .opp-name { font-size: 21px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; }
+    .opp-team { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .badge { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; padding: 5px 11px; border-radius: 999px; white-space: nowrap; }
+    .badge-green { background: var(--emerald-soft); color: var(--emerald-dark); }
+    .badge-amber { background: var(--amber-soft); color: var(--amber-dark); }
+    .money-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+      background: linear-gradient(90deg, #ecfdf5 0%, #f8fafc 100%); border: 1px solid #d1fae5;
+      border-radius: 12px; padding: 12px 16px; margin-bottom: 16px;
     }
-    .metric-item strong { color: var(--text-secondary); font-weight: 600; }
-    .opp-body { display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; color: var(--text-secondary); }
-    .opp-body strong { color: var(--text); }
-    .card-footer {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border);
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      gap: 8px; font-size: 13px; color: var(--text-muted);
-    }
-    .leaders-grid, .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .leader-name { font-size: 16px; font-weight: 800; margin-bottom: 4px; }
-    .leader-topic { font-size: 14px; font-weight: 700; color: var(--accent-text); margin-bottom: 8px; }
-    .leader-text { font-size: 14px; color: var(--text-secondary); margin-bottom: 10px; }
-    .leader-insight {
-      background: var(--surface-alt); border-left: 3px solid var(--accent);
-      padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 13.5px; color: var(--text); margin-bottom: 10px;
-    }
-    .note-box {
-      background: var(--surface); border: 1px dashed #cbd5e1; border-radius: 12px;
-      padding: 14px 16px; font-size: 14px; color: var(--text-secondary); margin-top: 12px;
-    }
-    .mini-label { font-size: 12px; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; }
-    .allin-title { font-size: 16px; font-weight: 800; margin-bottom: 8px; line-height: 1.4; }
-    .allin-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; font-size: 13.5px; font-weight: 600; }
-    .sources-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
-    .sources-list li { padding-left: 16px; position: relative; }
-    .sources-list li::before { content: "•"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
-    .footer { text-align: center; font-size: 12.5px; color: var(--text-muted); margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); }
-    .loading { text-align: center; padding: 48px 20px; color: var(--text-muted); font-size: 15px; }
-    @media (max-width: 720px) {
-      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .leaders-grid, .two-col, .metrics-row { grid-template-columns: 1fr; }
-      .hero { padding: 20px; }
-      .hero h2 { font-size: 21px; }
+    .money-main { font-size: 22px; font-weight: 900; color: var(--emerald-dark); letter-spacing: -0.02em; }
+    .money-chip { font-size: 12.5px; font-weight: 700; color: var(--ink-2); background: #fff; border: 1px solid var(--line); padding: 3px 10px; border-radius: 999px; }
+    .opp-grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    .mini-block { background: var(--bg); border-radius: 12px; padding: 13px 14px; font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
+    .mini-block-title { font-size: 12px; font-weight: 900; color: var(--ink); margin-bottom: 5px; }
+    .mini-block.verdict { background: var(--amber-soft); border: 1px solid #fde68a; }
+    details.opp-more { border-top: 1px dashed var(--line); padding-top: 10px; margin-top: 6px; }
+    details.opp-more summary { font-size: 13px; font-weight: 700; color: var(--muted); cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px; }
+    details.opp-more summary::-webkit-details-marker { display: none; }
+    details.opp-more summary:hover { color: var(--ink); }
+    .more-grid { margin-top: 10px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; font-size: 13px; color: var(--ink-2); background: var(--surface-warm); padding: 12px 14px; border-radius: 10px; }
+    .opp-foot { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 12.5px; color: var(--muted); }
+    .cta-link { display: inline-flex; align-items: center; gap: 4px; background: var(--ink); color: #fff !important; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; text-decoration: none !important; }
+    .cta-link:hover { opacity: 0.88; }
+    .leaders-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .quote-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); position: relative; }
+    .q-mark { font-family: Georgia, serif; font-size: 46px; line-height: 1; color: #e4e0d8; position: absolute; right: 18px; top: 10px; }
+    .q-who { font-size: 14px; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
+    .q-topic { font-size: 16.5px; font-weight: 800; line-height: 1.35; margin-bottom: 10px; }
+    .q-body { font-size: 13.5px; color: var(--ink-2); margin-bottom: 12px; line-height: 1.6; }
+    .q-takeaway { background: #fef9c3; border-left: 4px solid #eab308; border-radius: 0 10px 10px 0; padding: 10px 12px; font-size: 13px; color: var(--ink); margin-bottom: 12px; }
+    .empty-fun { background: var(--surface); border: 1px dashed #cbd5e1; border-radius: var(--radius); padding: 22px 24px; display: flex; align-items: flex-start; gap: 14px; font-size: 14px; color: var(--ink-2); }
+    .empty-emoji { font-size: 28px; line-height: 1; }
+    .allin-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .allin-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+    .allin-kicker { display: inline-block; font-size: 11.5px; font-weight: 800; color: var(--coral); background: var(--coral-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .allin-title { font-size: 16.5px; font-weight: 800; line-height: 1.4; margin-bottom: 8px; }
+    .allin-text { font-size: 13.5px; color: var(--ink-2); margin-bottom: 12px; }
+    .allin-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+    details.sources-box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+    details.sources-box summary { font-size: 14px; font-weight: 800; cursor: pointer; }
+    .sources-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; }
+    .footer { text-align: center; font-size: 12.5px; color: var(--muted); margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .loading { text-align: center; padding: 60px 20px; color: var(--muted); font-size: 15px; }
+    @media (max-width: 780px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pb-steps, .opp-grid3, .leaders-grid, .allin-grid, .more-grid { grid-template-columns: 1fr; }
+      .playbook { padding: 20px; }
+      .opp-card { padding: 18px; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header class="topbar">
+  <nav class="nav">
+    <div class="nav-inner">
       <div class="brand">
-        <div class="brand-badge">¥</div>
+        <div class="logo">¥</div>
         <div>
-          <h1>真金AI早报 · RealCash AI</h1>
-          <p>严格核实 · 面向非技术商业创始人的每日 AI 变现简报</p>
+          <div class="brand-title">真金AI早报</div>
+          <div class="brand-sub">RealCash AI · 只看真金白银</div>
         </div>
       </div>
-      <div class="issue-picker">
-        <label for="issueSelect">切换期次</label>
-        <select id="issueSelect" aria-label="选择早报日期"></select>
-      </div>
-    </header>
-    <main id="app"><div class="loading">正在加载最新早报数据…</div></main>
-    <footer class="footer">
-      <p>真金AI早报（RealCash AI）· 所有营收数字均来自支付平台公开验证页与一手来源，每日自动核查更新。</p>
-    </footer>
-  </div>
+      <select id="issueSelect" class="date-select" aria-label="切换期次"></select>
+    </div>
+  </nav>
+  <main class="container" id="app"><div class="loading">正在准备今天的赚钱简报…</div></main>
+  <footer class="footer">真金AI早报（RealCash AI）· 所有营收均来自支付平台公开验证页与一手来源，不吹牛、不凑数。</footer>
   <script>
     const app = document.getElementById("app");
     const select = document.getElementById("issueSelect");
+    let currentTab = "all";
     function esc(s) {
       if (s === null || s === undefined) return "";
       return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;");
     }
+    function firstDollar(text) {
+      if (!text) return "";
+      const m = String(text).match(/\$[\d,]+(?:\.\d+)?/);
+      return m ? m[0] : text.split("（")[0];
+    }
+    function applyTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.tab === tab));
+      document.querySelectorAll("[data-section]").forEach(el => el.classList.toggle("hidden", !(tab === "all" || el.dataset.section === tab)));
+    }
     function render(issue) {
-      const kpis = (issue.kpis || []).map(k => `<div class="kpi-card"><div class="kpi-value">${esc(k.value)}</div><div class="kpi-label">${esc(k.label)}</div></div>`).join("");
-      const reasons = ((issue.recommendation && issue.recommendation.reasons) || []).map(r => `<li>${esc(r)}</li>`).join("");
-      const opps = (issue.opportunities || []).map(o => {
-        const tone = o.badgeTone === "amber" ? "badge-amber" : "badge-green";
-        return `<article class="card"><div class="opp-header"><div class="opp-name">${esc(o.name)}</div><span class="badge ${tone}">${esc(o.badge || "已验证")}</span></div><div class="metrics-row"><div class="metric-item"><strong>营收：</strong>${esc(o.revenue)}</div><div class="metric-item"><strong>MRR：</strong>${esc(o.mrr)}</div><div class="metric-item"><strong>订阅/用户：</strong>${esc(o.subs)}</div><div class="metric-item"><strong>定价：</strong>${esc(o.pricing)}</div><div class="metric-item"><strong>团队：</strong>${esc(o.team)}</div><div class="metric-item"><strong>验证状态：</strong>${esc(o.verifiedBy)}</div></div><div class="opp-body"><p><strong>卖什么给谁：</strong>${esc(o.whatItSells)}</p><p><strong>为什么掏钱：</strong>${esc(o.whyPay)}</p><p><strong>真伪需求判断：</strong>${esc(o.demandVerdict)}</p></div><div class="card-footer"><span>数据更新：${esc(o.updatedAt || issue.date)}</span>${o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.sourceLabel || "查看原始验证页")} →</a>` : ""}</div></article>`;
+      const kpis = (issue.kpis || []).map(k => `<div class="kpi"><div class="kpi-num">${esc(k.value)}</div><div class="kpi-lbl">${esc(k.label)}</div></div>`).join("");
+      const reasons = ((issue.recommendation && issue.recommendation.reasons) || []).map((r, i) => `<div class="pb-step"><div class="pb-step-num">${i + 1}</div><div>${esc(r)}</div></div>`).join("");
+      const opps = (issue.opportunities || []).map((o, idx) => {
+        const isAmber = o.badgeTone === "amber";
+        const mainRev = firstDollar(o.revenue);
+        const mrrShort = firstDollar(o.mrr);
+        const subsShort = (o.subs || "").split("（")[0];
+        const shortTeam = (o.team || "").split("（")[0];
+        const verifiedShort = (o.verifiedBy || "").replace("TrustMRR（", "").replace("）", "");
+        return `<article class="opp-card"><div class="opp-top"><div class="opp-rank-wrap"><div class="opp-rank">0${idx + 1}</div><div><div class="opp-name">${esc(o.name)}</div><div class="opp-team">${esc(shortTeam)} · ${esc(verifiedShort)}</div></div></div><span class="badge ${isAmber ? "badge-amber" : "badge-green"}">${isAmber ? "⚠️" : "✅"} ${esc(o.badge || "已验证")}</span></div><div class="money-bar"><div class="money-main">${esc(mainRev)} <span style="font-size:12px;font-weight:700;color:var(--muted);">近30天</span></div>${mrrShort ? `<span class="money-chip">MRR ${esc(mrrShort)}</span>` : ""}${subsShort ? `<span class="money-chip">${esc(subsShort)}</span>` : ""}</div><div class="opp-grid3"><div class="mini-block"><div class="mini-block-title">💡 它在卖什么</div><div>${esc(o.whatItSells)}</div></div><div class="mini-block"><div class="mini-block-title">💸 凭啥掏钱</div><div>${esc(o.whyPay)}</div></div><div class="mini-block verdict"><div class="mini-block-title">🎯 值不值得抄</div><div>${esc(o.demandVerdict)}</div></div></div><details class="opp-more"><summary>展开完整核实数据 ▾</summary><div class="more-grid"><div><strong>完整营收：</strong>${esc(o.revenue)}</div><div><strong>MRR 说明：</strong>${esc(o.mrr)}</div><div><strong>定价详情：</strong>${esc(o.pricing)}</div><div><strong>订阅/用户：</strong>${esc(o.subs)}</div><div><strong>团队背景：</strong>${esc(o.team)}</div><div><strong>核验平台：</strong>${esc(o.verifiedBy)}</div></div></details><div class="opp-foot"><span>核验更新：${esc(o.updatedAt || issue.date)}</span>${o.url ? `<a class="cta-link" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(o.sourceLabel || "看验证页")} ↗</a>` : ""}</div></article>`;
       }).join("");
-      const leaders = (issue.leaders || []).length ? `<div class="leaders-grid">${issue.leaders.map(l => `<article class="card"><div class="leader-name">${esc(l.name)}</div><div class="leader-topic">${esc(l.topic)}</div><p class="leader-text">${esc(l.whatSaid)}</p><div class="leader-insight"><strong>创业启发：</strong>${esc(l.insight)}</div><div class="card-footer"><span>${esc(l.date || issue.date)}</span>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.sourceLabel || "查看来源")} →</a>` : ""}</div></article>`).join("")}</div>` : "";
-      const lNote = issue.leadersNote ? `<div class="note-box">${esc(issue.leadersNote)}</div>` : "";
+      const leadersList = issue.leaders || [];
+      const leadersContent = leadersList.length ? `<div class="leaders-grid">${leadersList.map(l => `<article class="quote-card"><div class="q-mark">“</div><div class="q-who">${esc(l.name)} · <span style="color:var(--muted);font-weight:600;">${esc(l.date || issue.date)}</span></div><div class="q-topic">${esc(l.topic)}</div><p class="q-body">${esc(l.whatSaid)}</p><div class="q-takeaway"><strong>对你有什么用：</strong>${esc(l.insight)}</div>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.sourceLabel || "看一手来源")} →</a>` : ""}</article>`).join("")}</div>` : `<div class="empty-fun"><div class="empty-emoji">🍵</div><div><strong style="color:var(--ink);">今天大佬们没说新干货，不硬凑数。</strong><p style="margin-top:4px;">${esc(issue.leadersNote || "")}</p></div></div>`;
       const ep = (issue.allIn && issue.allIn.latestEpisode) || {};
       const deb = (issue.allIn && issue.allIn.latestDebate) || {};
-      const sources = (issue.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join("");
-      app.innerHTML = `<section class="hero"><div class="hero-meta">期次 · ${esc(issue.date)}</div><h2>${esc(issue.issueTitle)}</h2><p>${esc(issue.summary)}</p></section><section class="kpi-grid">${kpis}</section>${issue.recommendation ? `<section class="rec-card"><div class="rec-eyebrow">今日唯一推荐方向</div><h3>${esc(issue.recommendation.headline)}</h3><ul>${reasons}</ul></section>` : ""}<section class="section"><h3 class="section-title">支付验证 AI 创业机会 Top 3</h3><div class="opp-grid">${opps}</div></section><section class="section"><h3 class="section-title">AI 领军人物新观点</h3>${leaders}${lNote}</section><section class="section"><h3 class="section-title">All-In Podcast 动态</h3><div class="two-col"><article class="card"><div class="mini-label">${esc(ep.label || "最新正片")}</div><div class="allin-title">${esc(ep.title || "暂无更新")}</div><p class="leader-text">${esc(ep.summary || "")}</p><div class="allin-links">${ep.url ? `<a href="${esc(ep.url)}" target="_blank" rel="noopener noreferrer">${esc(ep.sourceLabel || "观看正片")} →</a>` : ""}</div></article><article class="card"><div class="mini-label">${esc(deb.label || "核心分歧")}</div><div class="allin-title">${esc(deb.title || "")}</div><p class="leader-text">${esc(deb.summary || "")}</p>${deb.biasNote ? `<p class="leader-text" style="color:var(--text-muted);font-size:13px;">${esc(deb.biasNote)}</p>` : ""}<div class="allin-links">${deb.url ? `<a href="${esc(deb.url)}" target="_blank" rel="noopener noreferrer">${esc(deb.sourceLabel || "相关详摘")} →</a>` : ""}${deb.transcriptUrl ? `<a href="${esc(deb.transcriptUrl)}" target="_blank" rel="noopener noreferrer">${esc(deb.transcriptLabel || "文字稿")} →</a>` : ""}</div></article></div></section><section class="section"><h3 class="section-title">核实来源清单</h3><div class="card"><ul class="sources-list">${sources}</ul></div></section>`;
+      const sources = (issue.sources || []).map(s => `<li>• <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join("");
+      app.innerHTML = `<header class="hero"><div class="hero-top"><span class="issue-pill">${esc(issue.date)} 期</span><span class="read-pill">⏱ 30 秒看完今天重点</span></div><h1>${esc(issue.issueTitle)}</h1><p class="hero-lead">${esc(issue.summary)}</p></header><section class="kpi-strip">${kpis}</section>${issue.recommendation ? `<section class="playbook"><span class="pb-tag">今日只押这一条</span><h2>${esc(issue.recommendation.headline)}</h2><div class="pb-steps">${reasons}</div></section>` : ""}<div class="tabs" role="tablist"><button class="tab-btn active" data-tab="all">全部看</button><button class="tab-btn" data-tab="opps">💰 赚钱项目 (3)</button><button class="tab-btn" data-tab="leaders">🔥 大佬发言 (${leadersList.length})</button><button class="tab-btn" data-tab="allin">🎙️ All-In 拆解</button></div><section class="sec" data-section="opps"><div class="sec-head"><h3 class="sec-title">💰 支付验证 AI 赚钱项目 Top 3</h3><span class="sec-sub">先看结论，细节可点开</span></div><div class="opp-list">${opps}</div></section><section class="sec" data-section="leaders"><div class="sec-head"><h3 class="sec-title">🔥 AI 大佬今天说了啥</h3><span class="sec-sub">没实锤就不放</span></div>${leadersContent}</section><section class="sec" data-section="allin"><div class="sec-head"><h3 class="sec-title">🎙️ All-In Podcast 动态</h3></div><div class="allin-grid"><article class="allin-card"><span class="allin-kicker">${esc(ep.label || "最新正片")}</span><div class="allin-title">${esc(ep.title || "暂无更新")}</div><p class="allin-text">${esc(ep.summary || "")}</p><div class="allin-links">${ep.url ? `<a href="${esc(ep.url)}" target="_blank" rel="noopener noreferrer">${esc(ep.sourceLabel || "看频道")} →</a>` : ""}</div></article><article class="allin-card"><span class="allin-kicker">${esc(deb.label || "核心分歧")}</span><div class="allin-title">${esc(deb.title || "")}</div><p class="allin-text">${esc(deb.summary || "")}</p><div class="allin-links">${deb.url ? `<a href="${esc(deb.url)}" target="_blank" rel="noopener noreferrer">${esc(deb.sourceLabel || "详摘")} →</a>` : ""}${deb.transcriptUrl ? `<a href="${esc(deb.transcriptUrl)}" target="_blank" rel="noopener noreferrer">${esc(deb.transcriptLabel || "文字稿")} →</a>` : ""}</div></article></div></section><details class="sources-box"><summary>🔗 展开本期核实来源清单（${(issue.sources || []).length} 条）</summary><ul class="sources-list">${sources}</ul></details>`;
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => applyTab(btn.dataset.tab)));
+      applyTab(currentTab);
     }
     async function loadIssue(date) {
-      app.innerHTML = `<div class="loading">正在加载 ${esc(date)} 早报…</div>`;
+      app.innerHTML = `<div class="loading">正在打开 ${esc(date)} 期…</div>`;
       try {
         const res = await fetch(`data/issues/${date}.json?t=${Date.now()}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         render(await res.json());
       } catch (err) {
-        app.innerHTML = `<div class="card"><p style="color:#b91c1c;">加载 ${esc(date)} 数据失败：${esc(err.message)}</p></div>`;
+        app.innerHTML = `<div class="opp-card"><p style="color:#b91c1c;">加载失败：${esc(err.message)}</p></div>`;
       }
     }
     async function init() {
@@ -191,12 +214,12 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const index = await res.json();
         const issues = index.issues || [];
-        if (!issues.length) { app.innerHTML = `<div class="card"><p>暂无已发布的早报期次。</p></div>`; return; }
+        if (!issues.length) { app.innerHTML = `<div class="opp-card"><p>暂无已发布的早报。</p></div>`; return; }
         select.innerHTML = issues.map(item => `<option value="${esc(item.date)}">${esc(item.date)} · ${esc(item.title || "")}</option>`).join("");
-        select.addEventListener("change", (e) => loadIssue(e.target.value));
+        select.addEventListener("change", e => loadIssue(e.target.value));
         loadIssue(issues[0].date);
       } catch (err) {
-        app.innerHTML = `<div class="card"><p style="color:#b91c1c;">加载早报索引失败：${esc(err.message)}</p></div>`;
+        app.innerHTML = `<div class="opp-card"><p style="color:#b91c1c;">索引加载失败：${esc(err.message)}</p></div>`;
       }
     }
     init();
